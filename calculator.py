@@ -1,13 +1,13 @@
-# Simple Calculator by Aditya
+Simple CLI Calculator by Aditya Pandey
 
-print("=== Aditya ka Calculator ===")
-
-num1 = float(input("Pehla number daalo: "))
-num2 = float(input("Dusra number daalo: "))
-
-print("Jod: ", num1 + num2)
-print("Ghatav: ", num1 - num2)
-print("Guna: ", num1 * num2)
-print("Bhag: ", num1 / num2)
-
-print("Thanks for using! 😄")
+print("=== Simple Python Calculator ===")
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+print("Addition:", num1 + num2)
+print("Subtraction:", num1 - num2)
+print("Multiplication:", num1 * num2)
+if num2 != 0:
+print("Division:", num1 / num2)
+else:
+print("Division: Error (Cannot divide by zero)")
+print("Thank you for using the calculator!")
